@@ -1,0 +1,20 @@
+{
+  "paper_checkpoint": {
+    "logical_id": "WordPart v6.49 epoch_3",
+    "filename": "epoch_3.pth",
+    "size_bytes": 756766191,
+    "sha256": "45767ac9fcec834ed9c5f004aa2cb8e6f0c46bff6a5d4e01a6482410b45e1f8e",
+    "included": false,
+    "reason": "Exceeds the 50 MB attachment limit"
+  },
+  "initialization_checkpoint": {
+    "logical_id": "WordPart v6.2 epoch_150",
+    "filename": "epoch_150.pth",
+    "size_bytes": 761531263,
+    "sha256": "40a6357866a13c01703e1b4f8b1e7990de59c2f2bbf04af0006dd3245eb851f6",
+    "included": false,
+    "reason": "Exceeds the 50 MB attachment limit"
+  },
+  "loading_interface": "Pass an explicit path with --checkpoint_path, --ckpt, or --init_model_path as documented.",
+  "release_boundary": "Formal weights are identified here for audit and are intended to accompany the complete research release; they are not embedded or approximated in this attachment."
+}
