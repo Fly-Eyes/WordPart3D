@@ -26,7 +26,8 @@ The CPU smoke test exercises the four-factor fusion module. Full segmentation re
 
 Use the [reproduction instructions](REPRODUCTION.md) for checkpoint, feature-root and benchmark setup, 16-setting evaluation, and refinement. The final paper checkpoint is WordPart v6.49 epoch 3. Its SHA-256 is recorded in the [checkpoint manifest](config/checkpoint_manifest.json).
 
-Data and model downloads will be added when their Hugging Face repositories are available.
+- [Description annotations](https://huggingface.co/datasets/Fly-Eyes/WordPart3D)
+- [Paper checkpoint (v6.49, epoch 3)](https://huggingface.co/Fly-Eyes/WordPart3D)
 
 ## License
 
